@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Rainwater Calculator</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .faq-question {
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 0.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <a href="index.html" class="nav-logo">💧 RainCalc</a>
+            <div class="nav-links">
+                <a href="index.html">Calculator</a>
+                <a href="info.html">How It Works</a>
+                <a href="tips.html">Conservation Tips</a>
+                <a href="faq.html" class="active">FAQ</a>
+                <a href="login.html" class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Login</a>
+            </div>
+        </nav>
+
+        <main class="faq-container fade-in">
+            <h1 style="text-align: center; margin-bottom: 2rem; color: var(--primary-dark);">Frequently Asked Questions
+            </h1>
+
+            <div class="faq-item">
+                <div class="faq-question"> Is rainwater harvesting legal? <span>+</span></div>
+                <div class="faq-answer">Yes, in most places. However, some regions have specific regulations regarding
+                    the amount you can collect. Always check your local laws.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question"> Is harvested rainwater safe to drink? <span>+</span></div>
+                <div class="faq-answer">Generally, no. Rainwater collected from roofs can contain contaminants. It
+                    should be filtered and treated before using for drinking or cooking. It IS safe for gardening and
+                    flushing toilets.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question"> How much does a system cost? <span>+</span></div>
+                <div class="faq-answer">Simple rain barrel systems can cost under ₹5,000. Larger, whole-house systems
+                    with
+                    pumps and filtration can range from ₹1,00,000 to ₹8,00,000+.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question"> How do I maintain my system? <span>+</span></div>
+                <div class="faq-answer">Regularly clean gutters, check filters/screens for debris, and inspect the tank
+                    for leaks or mosquito breeding.</div>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>Built for a Greener Future 🌿</p>
+        </footer>
+    </div>
+</body>
+
+</html>

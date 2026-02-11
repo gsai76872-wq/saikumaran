@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conservation Tips - Rainwater Calculator</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .tips-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .tip-card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 1.5rem;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .tip-number {
+            background: var(--primary-color);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <a href="index.html" class="nav-logo">💧 RainCalc</a>
+            <div class="nav-links">
+                <a href="index.html">Calculator</a>
+                <a href="info.html">How It Works</a>
+                <a href="tips.html" class="active">Conservation Tips</a>
+                <a href="faq.html">FAQ</a>
+                <a href="login.html" class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Login</a>
+            </div>
+        </nav>
+
+        <main class="tips-container fade-in">
+            <h1 style="text-align: center; margin-bottom: 2rem; color: var(--primary-dark);">Water Conservation Tips
+            </h1>
+
+            <div class="tip-card">
+                <div class="tip-number">1</div>
+                <div>
+                    <h3>Fix Leaks Promptly</h3>
+                    <p>A dripping faucet can waste up to 20 gallons of water per day. Check your plumbing regularly.</p>
+                </div>
+            </div>
+
+            <div class="tip-card">
+                <div class="tip-number">2</div>
+                <div>
+                    <h3>Install Low-Flow Fixtures</h3>
+                    <p>Low-flow showerheads and faucet aerators can reduce water usage by up to 50% without sacrificing
+                        pressure.</p>
+                </div>
+            </div>
+
+            <div class="tip-card">
+                <div class="tip-number">3</div>
+                <div>
+                    <h3>Mulch Your Garden</h3>
+                    <p>Applying mulch around plants reduces evaporation and keeps the soil moist for longer periods.</p>
+                </div>
+            </div>
+
+            <div class="tip-card">
+                <div class="tip-number">4</div>
+                <div>
+                    <h3>Harvest Rainwater</h3>
+                    <p>Use your harvested rainwater for gardening, washing cars, and flushing toilets to save potable
+                        water.</p>
+                </div>
+            </div>
+
+            <div class="hero-image-placeholder"
+                style="background: url('https://placehold.co/800x300?text=Save+Water,+Save+Life'); background-size: cover; height: 200px; border-radius: 12px; margin-top: 2rem;">
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>Built for a Greener Future 🌿</p>
+        </footer>
+    </div>
+</body>
+
+</html>

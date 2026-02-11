@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Rainwater Harvesting</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .info-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero-banner {
+            background: linear-gradient(135deg, var(--primary-dark), var(--primary-color));
+            color: white;
+            padding: 3rem 2rem;
+            border-radius: 16px;
+            margin-bottom: 3rem;
+            text-align: center;
+            box-shadow: var(--shadow-md);
+        }
+
+        .info-section {
+            margin-bottom: 3rem;
+        }
+
+        .info-section h2 {
+            color: var(--primary-dark);
+            border-bottom: 2px solid var(--primary-light);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .info-card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: var(--shadow-sm);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        ul {
+            padding-left: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <a href="index.html" class="nav-logo">💧 RainCalc</a>
+            <div class="nav-links">
+                <a href="index.html">Calculator</a>
+                <a href="info.html" class="active">How It Works</a>
+                <a href="tips.html">Conservation Tips</a>
+                <a href="faq.html">FAQ</a>
+                <a href="login.html" class="btn-secondary" style="padding: 0.5rem 1rem; font-size: 0.9rem;">Login</a>
+            </div>
+        </nav>
+
+        <main class="info-content fade-in">
+            <div class="hero-banner">
+                <h1>Why Harvest Rainwater?</h1>
+                <p>A simple step towards self-sufficiency and environmental stewardship.</p>
+            </div>
+
+            <section class="info-section">
+                <h2>What is Rainwater Harvesting?</h2>
+                <div
+                    style="width: 100%; height: 250px; background: #EEE url('https://placehold.co/800x400?text=Rainwater+Harvesting+Diagram') no-repeat center center; background-size: cover; border-radius: 12px; margin-bottom: 1.5rem;">
+                </div>
+                <p>Rainwater harvesting is the collection and storage of rain, rather than allowing it to run off.
+                    Rainwater is collected from a roof-like surface and redirected to a tank, cistern, deep pit (well,
+                    shaft, or borehole), aquifer, or a reservoir with percolation.</p>
+            </section>
+
+            <section class="info-grid">
+                <article class="info-card">
+                    <div
+                        style="height: 150px; background: url('https://placehold.co/400x200?text=Economic+Savings') center/cover; border-radius: 8px; margin-bottom: 1rem;">
+                    </div>
+                    <span class="icon">💰</span>
+                    <h3>Economic Benefits</h3>
+                    <ul>
+                        <li>Reduces water bills significantly.</li>
+                        <li>Low maintenance costs after initial setup.</li>
+                        <li>Reduces demand on municipal water supply.</li>
+                        <li>Can provide water during droughts or restrictions.</li>
+                    </ul>
+                </article>
+
+                <article class="info-card">
+                    <div
+                        style="height: 150px; background: url('https://placehold.co/400x200?text=Green+Environment') center/cover; border-radius: 8px; margin-bottom: 1rem;">
+                    </div>
+                    <span class="icon">🌍</span>
+                    <h3>Environmental Impact</h3>
+                    <ul>
+                        <li>Reduces soil erosion and flooding in urban areas.</li>
+                        <li>Replenishes groundwater levels.</li>
+                        <li>Less energy required to pump and treat water.</li>
+                        <li>Promotes water conservation awareness.</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="info-section" style="margin-top: 3rem;">
+                <h2>Basic Components</h2>
+                <div style="text-align: center; margin-bottom: 2rem;">
+                    <img src="rainwater_diagram.jpg" alt="Rainwater Harvesting System Diagram"
+                        style="max-width: 100%; border-radius: 12px; box-shadow: var(--shadow-sm);">
+                </div>
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>1. Catchment Area</h4>
+                        <p>The surface (usually a roof) upon which the rain falls. The quality of water depends on the
+                            surface material.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>2. Transportation</h4>
+                        <p>Gutters and downpipes that carry the water from the catchment to the storage tank.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>3. First Flush Diverter</h4>
+                        <p>Ensures the first runoff (which may contain debris/dirt) is flushed out before entering the
+                            tank.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>4. Storage Tank</h4>
+                        <p>Ideally made of inert material like food-grade plastic, concrete, or stainless steel.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="index.html" class="btn-primary"
+                    style="display: inline-block; width: auto; padding: 1rem 3rem;">Start Calculating Now</a>
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>Built for a Greener Future 🌿</p>
+        </footer>
+    </div>
+</body>
+
+</html>
